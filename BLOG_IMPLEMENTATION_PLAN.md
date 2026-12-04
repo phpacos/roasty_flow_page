@@ -1,9 +1,13 @@
 # Eleventy Blog Implementation Plan
 
-Status: planned, not implemented  
-Repository: `phpacos/roasty_flow_page`  
-Target hosting: GitHub Pages  
-CMS: Pages CMS  
+Status: planned, not implemented
+
+Repository: `phpacos/roasty_flow_page`
+
+Target hosting: GitHub Pages
+
+CMS: Pages CMS
+
 Static site generator: Eleventy
 
 ## 1. Objective
