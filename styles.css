@@ -318,6 +318,9 @@ h3 {
 
 .hero-visual > img {
   width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: contain;
   border-radius: 1rem;
 }
 
@@ -520,6 +523,9 @@ h3 {
 
 .showcase-card > img {
   width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: contain;
   border: 1px solid var(--line);
   border-radius: 1rem;
   box-shadow: 0 1.2rem 3.5rem rgba(0, 0, 0, 0.32);
@@ -577,10 +583,10 @@ tbody tr:last-child td {
 .founder-section {
   display: grid;
   overflow: hidden;
-  grid-template-columns: minmax(20rem, 0.92fr) minmax(0, 1.08fr);
-  align-items: end;
-  gap: clamp(1.5rem, 5vw, 4.5rem);
-  padding: clamp(1.5rem, 4vw, 3.25rem) clamp(1.5rem, 5vw, 4rem) 0;
+  grid-template-columns: minmax(16rem, 0.68fr) minmax(0, 1.32fr);
+  align-items: center;
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+  padding: clamp(2rem, 4vw, 3.25rem) clamp(1.5rem, 5vw, 4rem);
   border-color: var(--line-strong);
   background:
     radial-gradient(circle at 18% 55%, rgba(255, 122, 47, 0.18), transparent 24rem),
@@ -589,20 +595,20 @@ tbody tr:last-child td {
 }
 
 .founder-photo {
-  align-self: end;
+  align-self: center;
 }
 
 .founder-photo img {
-  width: 165%;
+  width: 112%;
+  height: auto;
   max-width: none;
-  margin-left: -52%;
+  margin-left: -18%;
   filter: drop-shadow(0 1.5rem 2.5rem rgba(0, 0, 0, 0.35));
 }
 
 .founder-copy {
   align-self: center;
   max-width: 62ch;
-  padding-bottom: clamp(2rem, 5vw, 4rem);
 }
 
 .founder-copy h2 {
@@ -902,6 +908,7 @@ tbody tr:last-child td {
   .hero {
     min-height: 0;
     grid-template-columns: 1fr;
+    row-gap: clamp(5.5rem, 10vw, 7rem);
   }
 
   .hero-copy {
@@ -990,7 +997,7 @@ tbody tr:last-child td {
   }
 
   .founder-section {
-    padding-bottom: 0;
+    padding-bottom: clamp(2rem, 5vw, 3.25rem);
   }
 
   .founder-photo {
@@ -999,13 +1006,12 @@ tbody tr:last-child td {
 
   .founder-copy {
     order: 1;
-    padding-bottom: 0;
   }
 
   .founder-photo img {
-    width: 150%;
+    width: 112%;
     max-width: none;
-    margin-left: -35%;
+    margin-left: -12%;
   }
 
   .showcase-reverse .showcase-copy {
