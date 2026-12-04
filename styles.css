@@ -563,6 +563,62 @@ tbody tr:last-child td {
   color: var(--gold);
 }
 
+.founder-section {
+  display: grid;
+  overflow: hidden;
+  grid-template-columns: minmax(20rem, 0.92fr) minmax(0, 1.08fr);
+  align-items: end;
+  gap: clamp(1.5rem, 5vw, 4.5rem);
+  padding: clamp(1.5rem, 4vw, 3.25rem) clamp(1.5rem, 5vw, 4rem) 0;
+  border-color: var(--line-strong);
+  background:
+    radial-gradient(circle at 18% 55%, rgba(255, 122, 47, 0.18), transparent 24rem),
+    linear-gradient(135deg, rgba(255, 212, 92, 0.04), transparent 50%),
+    rgba(27, 25, 23, 0.94);
+}
+
+.founder-photo {
+  align-self: end;
+}
+
+.founder-photo img {
+  width: 165%;
+  max-width: none;
+  margin-left: -52%;
+  filter: drop-shadow(0 1.5rem 2.5rem rgba(0, 0, 0, 0.35));
+}
+
+.founder-copy {
+  align-self: center;
+  max-width: 62ch;
+  padding-bottom: clamp(2rem, 5vw, 4rem);
+}
+
+.founder-copy h2 {
+  max-width: 16ch;
+}
+
+.founder-copy > p:not(.eyebrow):not(.founder-signature) {
+  color: var(--muted-strong);
+}
+
+.founder-signature {
+  display: grid;
+  gap: 0.15rem;
+  margin: 1.75rem 0 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.founder-signature strong {
+  color: var(--gold);
+}
+
+.founder-signature span {
+  color: var(--muted);
+  font-size: 0.87rem;
+}
+
 .community-section {
   display: grid;
   grid-template-columns: minmax(17rem, 0.75fr) minmax(0, 1.25fr);
@@ -915,10 +971,30 @@ tbody tr:last-child td {
 
   .problem-section,
   .product-heading,
+  .founder-section,
   .community-section,
   .showcase-card,
   .showcase-reverse {
     grid-template-columns: 1fr;
+  }
+
+  .founder-section {
+    padding-bottom: 0;
+  }
+
+  .founder-photo {
+    order: 2;
+  }
+
+  .founder-copy {
+    order: 1;
+    padding-bottom: 0;
+  }
+
+  .founder-photo img {
+    width: 150%;
+    max-width: none;
+    margin-left: -35%;
   }
 
   .showcase-reverse .showcase-copy {
