@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://phpacos.github.io/roasty_flow_page/sitemap.xml
