@@ -294,6 +294,7 @@ h1 {
 .hero h1 {
   max-width: none;
   font-size: clamp(3.25rem, 4.15vw, 4.65rem);
+  line-height: 1.04;
   white-space: nowrap;
 }
 
