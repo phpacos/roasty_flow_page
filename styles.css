@@ -291,6 +291,12 @@ h1 {
   line-height: 0.94;
 }
 
+.hero h1 {
+  max-width: none;
+  font-size: clamp(3.25rem, 4.15vw, 4.65rem);
+  white-space: nowrap;
+}
+
 h2 {
   margin-bottom: 1rem;
   font-size: clamp(2rem, 4.8vw, 4rem);
@@ -1309,6 +1315,10 @@ tbody tr:last-child td {
     row-gap: clamp(5.5rem, 10vw, 7rem);
   }
 
+  .hero h1 {
+    font-size: clamp(3.25rem, 8.5vw, 5.2rem);
+  }
+
   .hero-copy {
     max-width: 780px;
   }
@@ -1388,8 +1398,8 @@ tbody tr:last-child td {
     font-size: 0.75rem;
   }
 
-  h1 {
-    font-size: clamp(2.9rem, 14vw, 5rem);
+  .hero h1 {
+    font-size: clamp(2rem, 8.8vw, 4rem);
   }
 
   .hero {
