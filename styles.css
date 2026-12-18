@@ -174,10 +174,7 @@ summary {
   width: 3rem;
   height: 3rem;
   flex: 0 0 auto;
-  border: 1px solid rgba(255, 212, 92, 0.35);
-  border-radius: 0.8rem;
-  background: var(--surface-raised);
-  box-shadow: 0 0.65rem 1.8rem rgba(255, 87, 29, 0.2);
+  object-fit: contain;
 }
 
 .brand-mark {
